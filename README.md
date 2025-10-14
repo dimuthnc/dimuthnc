@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Dimuth 👋
 
-<!--
-**dimuthnc/dimuthnc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Passionate software engineer (Sri Lanka ➜ Singapore) who enjoys turning ideas into resilient, maintainable systems and exploring what’s next in tech.
 
-Here are some ideas to get you started:
+### What I focus on
+- Building clean, dependable solutions to real problems  
+- Exploring modern engineering practices & emerging tools  
+- Delivering pragmatic value over hype  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### A bit beyond the code
+- 🏏 Cricket enthusiast (playing & loudly watching)  
+- 🌍 Avid traveller — UK, Israel, Malaysia, Vietnam so far (more loading…)  
+- 🌱 Rooted in Sri Lanka, growing in Singapore  
+- ☕ Powered by good coffee + curiosity  
+
+### Currently
+- Engineering @credit-agricole  
+- Open to interesting collaborations & knowledge sharing  
+
+### Quick stats
+![GitHub Streak](https://streak-stats.demolab.com?user=dimuthnc&theme=transparent)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dimuthnc&layout=compact&theme=transparent&hide_border=true)
+
+### Connect
+📧 dimuthcse@gmail.com  
+💼 LinkedIn (add if you’d like)  
+
+---
+
+> Always learning, always shipping—on the field and in the terminal.
