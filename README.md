@@ -2,6 +2,8 @@
 
 Passionate software engineer (Sri Lanka ➜ Singapore) who enjoys turning ideas into resilient, maintainable systems and exploring what’s next in tech.
 
+[Visit my Website](https://dimuthmenikgama.com)
+
 ### What I focus on
 - Building clean, dependable solutions to real problems  
 - Exploring modern engineering practices & emerging tools  
@@ -23,7 +25,8 @@ Passionate software engineer (Sri Lanka ➜ Singapore) who enjoys turning ideas 
 
 ### Connect
 📧 dimuthcse@gmail.com  
-💼 LinkedIn (https://www.linkedin.com/in/dimuththaraka/)  
+💼 LinkedIn (https://www.linkedin.com/in/dimuththaraka/)
+🔗 [dimuthmenikgama.com](https://dimuthmenikgama.com)
 
 ---
 
