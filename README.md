@@ -26,6 +26,7 @@ Passionate software engineer (Sri Lanka ➜ Singapore) who enjoys turning ideas 
 ### Connect
 📧 dimuthcse@gmail.com  
 💼 LinkedIn (https://www.linkedin.com/in/dimuththaraka/)
+
 🔗 [dimuthmenikgama.com](https://dimuthmenikgama.com)
 
 ---
