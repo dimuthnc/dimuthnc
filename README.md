@@ -20,8 +20,10 @@ Passionate software engineer (Sri Lanka ➜ Singapore) who enjoys turning ideas 
 - Open to interesting collaborations & knowledge sharing  
 
 ### Quick stats
-![GitHub Streak](https://streak-stats.demolab.com?user=dimuthnc&theme=transparent)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dimuthnc&layout=compact&theme=transparent&hide_border=true)
+<picture>
+  <source media="(max-width: 543px)" srcset="https://raw.githubusercontent.com/dimuthnc/dimuthnc/main/assets/stats-narrow.svg">
+  <img src="https://raw.githubusercontent.com/dimuthnc/dimuthnc/main/assets/stats.svg" width="100%" alt="Total contributions, current and longest streak, and top languages, refreshed daily">
+</picture>
 
 ### Connect
 📧 dimuthcse@gmail.com  
